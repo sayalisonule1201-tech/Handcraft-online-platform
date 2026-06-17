@@ -1,0 +1,139 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff8f0;
+  color: #333;
+}
+/* Container for Logo + Text */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;                   /* space between logo & text */
+    text-decoration: none;
+}
+
+/* Logo Image */
+.logo-img {
+    height: 45px;                /* adjust logo size */
+    width: auto;
+    object-fit: contain;
+}
+
+/* Website Title */
+.logo-text {
+    font-size: 26px;
+    font-weight: 700;
+    color: white;                /* text color in navbar */
+}
+
+/* Mobile-friendly logo size */
+@media (max-width: 768px) {
+    .logo-img {
+        height: 35px;
+    }
+    .logo-text {
+        font-size: 20px;
+    }
+}
+
+/* NAVBAR */
+.navbar {
+  background:#A0452E;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 14px;
+}
+
+.navbar .right a:hover {
+  color: #ffe5ae;
+}
+
+/* HERO default fallback */
+.hero {
+  height: 350px;
+  background: #333;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 38px;
+}
+
+.hero p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+.btn {
+  background: #f4b321;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  width: 80%;
+  margin: auto;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  border: 1px solid #f4b321;
+}
+
+.product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.product-img {
+  height: 160px;
+  background: #eee;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-weight: bold;
+  color: #b23a2a;
+}
+
+/* FOOTER */
+footer {
+  background: #2c1810;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  margin-top: 30px;
+}

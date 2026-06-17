@@ -1,0 +1,73 @@
+/* ---- Navbar ---- */
+.navbar {
+    background: #5E2A1B;
+    padding: 15px 25px;
+    color: #fff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ---- Page Title ---- */
+.category-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 30px 0 10px;
+    text-align: center;
+    color: #5A3825;
+}
+
+/* ---- Categories Grid ---- */
+.categories-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+/* ---- Category Card ---- */
+.category-card {
+    background: #ffffffd9;
+    padding: 18px 25px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 600;
+    color: #3e2a1f;
+    border: 2px solid #eecb8c;
+    text-decoration: none;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.07);
+    transition: 0.3s ease-in-out;
+}
+
+/* Emoji Icon */
+.category-card span {
+    font-size: 35px;
+}
+
+/* Hover Animation */
+.category-card:hover {
+    transform: translateY(-6px);
+    background: #fff7e8;
+    border-color: #d9963b;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ---- Footer ---- */
+.footer {
+    text-align: center;
+    background: #2d1b14;
+    color: #fff;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+}
